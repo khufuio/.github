@@ -14,7 +14,7 @@ Every role a tech team plays in one contract: scoping, UI/UX, front and back end
     <td align="center" width="25%">
       <a href="https://go.hive-tcg.app/c/hive"><img src="assets/hive-tcg.png" width="64" height="64" alt="Hive TCG"></a><br>
       <a href="https://go.hive-tcg.app/c/hive"><b>Hive TCG</b></a><br>
-      <sub>Anime card battler on a hex board</sub><br>
+      <sub>Anime hex-board card battler</sub><br>
       <sub>iOS · Android</sub><br>
       <sub>🟢 Live</sub>
     </td>
